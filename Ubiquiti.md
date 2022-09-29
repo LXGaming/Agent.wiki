@@ -2,6 +2,8 @@
 
 * **[UniFi Network Application](#unifi-network-application)**
 
+***
+
 ## UniFi Network Application
 ### Docker Compose
 ```yaml
