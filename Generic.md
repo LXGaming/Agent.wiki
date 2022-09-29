@@ -3,6 +3,8 @@
 * **[Command-Line Interface](#command-line-interface)**
 * **[Config](#config-agentconf)**
 
+***
+
 ## Command-Line Interface
 Linux / macOS
 ```shell
@@ -12,6 +14,8 @@ Windows
 ```shell
 java "-javaagent:agent-generic.jar" -jar application.jar
 ```
+
+***
 
 ## Config (agent.conf)
 ```hocon
