@@ -1,6 +1,9 @@
 # Sonatype
 
 * **[Nexus Repository Manager](#nexus-repository-manager)**
+* **[Config](#config-agentconf)**
+
+***
 
 ## Nexus Repository Manager
 ### Docker Compose
@@ -17,4 +20,25 @@ services:
       - /path/to/nexus/agent-sonatype.jar:/opt/sonatype/nexus/agent-sonatype.jar
       - /path/to/nexus/agent.conf:/opt/sonatype/nexus/agent.conf
       - /path/to/nexus/data:/nexus-data
+```
+
+***
+
+## Config (agent.conf)
+```hocon
+# For debugging purposes.
+debug {
+    export=false
+}
+mixin {
+    # Sonatype Nexus Repository Manager
+    nexus {
+        # If 'true', enables anonymizer patches.
+        anonymize=true
+        # If set, replaces the 'Uploader' of all assets with the specified value.
+        anonymize-name=anonymous
+        # If set, replaces the 'Uploader's IP Address' of all assets with the specified value.
+        anonymize-ip=127.0.0.1
+    }
+}
 ```
